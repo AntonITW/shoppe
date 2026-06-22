@@ -1,0 +1,16 @@
+﻿<Window x:Class="argh1.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:argh1"
+        mc:Ignorable="d"
+        Title="Вход" Height="490" Width="380">
+    <Grid>
+        <Button x:Name="btnLogin" Content="Войти" HorizontalAlignment="Center" Margin="0,274,0,0" VerticalAlignment="Top" Height="40" Width="80" Click="btnLogin_Click"/>
+        <Button x:Name="btnGuest" Content="Войти как гость" HorizontalAlignment="Center" Margin="0,376,0,0" VerticalAlignment="Top" Height="40" Width="158"/>
+        <TextBox x:Name="txtLogin" HorizontalAlignment="Center" Margin="0,97,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="txtPass" HorizontalAlignment="Center" Margin="0,163,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120"/>
+    </Grid>
+
+</Window>
